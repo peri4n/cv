@@ -11,6 +11,7 @@ telephone = "+49 (162) 304-2488"
 email = "fabian@fbull.de"
 linkedin = "linkedin.com/in/fabian-bull"
 github = "github.com/peri4n"
+homepage = "fbull.de"
 
 [personal.icon]
 address = "house"
@@ -49,7 +50,7 @@ medium = "#78787e"
 dark = "#3c3c42"
 
 [language.en]
-subtitle = "Software Engineer driven by insatiable curiosity"
+subtitle = "Senior Software Engineer focused on reliability and delivery"
 
 [import]
 path = "@preview/grotesk-cv:1.0.1"

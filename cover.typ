@@ -12,34 +12,41 @@
 
 
 #recipient-entry(
-  name: [Jane Doe],
-  title: [Hiring Manager],
-  company: [Cyberdyne Systems],
-  address: [123 Skynet Lane, Los Angeles, CA 90001, USA],
+  name: [Frederik Flöthner],
+  title: [Recruiting],
+  company: [secunet Security Networks AG],
+  address: [Kurfürstenstraße 58, 45138 Essen, Deutschland],
 )
 
 #v(20pt)
 
-// Alternative date formatting
-//#datetime.today().display()
-//
 #datetime.today().display("[day]/[month]/[year]")
 
-= Senior AI Engineer in search of new challenges
+= Bewerbung als Go/Rust Software Engineer - Kennziffer 3290/F
 
 #v(10pt)
 
-Dear Jane Doe,
+Sehr geehrter Herr Flöthner,
 
-I am writing to express my interest in the Senior AI Engineer position at Cyberdyne Systems. With over a decade of experience building sentient AI systems, including my work leading the Skynet project at Skynet Systems Inc., I am excited about the opportunity to contribute my expertise in artificial intelligence and machine learning to your team. I believe my unique background in autonomous systems and ethical AI development (post-apocalypse, of course) makes me an ideal fit for your ambitious initiatives.
+mit großer Motivation bewerbe ich mich als Go/Rust Software Engineer (Kennziffer 3290/F). 
+Die Verbindung aus Cloud-nativer Entwicklung in Go/Rust, souveränen europäischen Cloud-Lösungen und hohem Sicherheitsanspruch spricht mich besonders an.
 
-During my time at Skynet, I led the development of a highly advanced neural network that achieved self-awareness—an exciting milestone, though one that came with its own set of challenges. In hindsight, I’ve gained a deep appreciation for the importance of stringent testing, safety protocols, and thoughtful consideration of all possible outcomes. My ability to design scalable AI systems that can process vast amounts of data in real time and make complex decisions autonomously has significantly evolved. Rest assured, my focus is now on creating solutions that prioritize both human oversight and positive societal impact (no more global domination plots—I’ve learned my lesson).
+Aktuell arbeite ich als Lead Software Engineer bei SENEC (seit 2023). 
+Ich verantworte Planung und Releases, betreibe mehrere produktive Services und habe ein Monitoring- und Alerting-System für Schlüsselmetriken und Service-Checks aufgebaut. 
+Im Alltag setze ich auf Kubernetes (selbst gemanagte Cluster), Docker, GitLab CI, ArgoCD (GitOps) sowie Prometheus/Grafana. Für reproduzierbare Builds und Tooling nutze ich Nix.
 
-At Tyrell Corporation, I collaborated closely with hardware engineers to bring AI to life in humanoid robots. I’m proud to have contributed to projects like the Nexus-6 replicants, where we integrated machine learning models that closely mimicked human behavior. While they weren't perfect, I gained valuable experience working on AI that could balance technical innovation with ethical considerations—an area I continue to be passionate about today.
+Ich interessiere mich stark für Cyber-Security und habe Nix und Rust im täglichen Einsatz - Nix für reproduzierbare Dev/CI-Umgebungen und Toolchains; 
+Rust für performante, zuverlässige Services (u. a. async-Ökosystem). 
+Qualität sichere ich über automatisierte Integrations-/Systemtests, konsequente Code-Reviews und solide Dokumentation.
 
-I am confident that my combination of technical expertise and hands-on experience with some of the most complex AI projects (some would call them world-changing) positions me to bring real value to Cyberdyne Systems. I am particularly excited by your work on autonomous systems and robotics, and I look forward to the opportunity to contribute to projects that will shape the future of AI—ethically and responsibly this time.
+Davor entwickelte ich bei Datameer (2015-2022) eine ETL-Plattform für Fortune-500-Kunden, leitete ein Development-Chapter und mentorierte Kolleginnen und Kollegen;
+Reviews und klare Standards gehörten zum Alltag.
 
-Thank you for considering my application. I would love to discuss how I can apply my unique skill set to help drive your AI initiatives forward. Please feel free to contact me at your convenience to schedule a conversation.
+Die in Ihrer Anzeige genannten Themen wie Monitoring-Stacks (Prometheus/Grafana/Loki), Git-basierte Zusammenarbeit (GitLab/MRs), Linux-Shell-Arbeitsstil sowie Infrastruktur-Automatisierung (Ansible/OpenTofu/Terraform) sind mir vertraut bzw. arbeite ich mich schnell ein. Ich freue mich darauf, in einem innovationsfreudigen Team Anwendungen zu bauen, die Menschen das Reisen erleichtern - und gleichzeitig sensible Daten maximal schützen.
 
-Best regards, \
+Ich kann nicht täglich an einem der Firmenstandorte sein, komme aber bei Bedarf gerne ins Büro.
+
+Meine Kündigungsfrist ist der 01.06.2026, meine Gehaltsvorstellung liegt bei 90.000 EUR p. a. brutto. Über ein Gespräch freue ich mich sehr.
+
+Mit freundlichen Grüßen, \
 #first-name #last-name

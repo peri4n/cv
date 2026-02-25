@@ -25,6 +25,18 @@
   ),
 )
 
+=== AI
+
+#skill-entry(
+  accent-color,
+  skills: (
+    [Claude],
+    [OpenAI],
+    [MCP Server],
+  ),
+
+)
+
 === Frameworks
 
 #skill-entry(
@@ -35,6 +47,8 @@
     [Flask],
     [Spring Boot],
     [Tokio],
+    [Kafka],
+    [MQTT],
   ),
 
 )
@@ -49,7 +63,8 @@
     [ArgoCD],
     [Prometheus],
     [Grafana],
-    [GitLab]
+    [GitLab],
+    [Nix],
   ),
 )
 

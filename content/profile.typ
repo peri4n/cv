@@ -10,4 +10,4 @@
 
 #v(5pt)
 
-  Professional nerd, passionate about learning new technologies and improving processes to enhance team productivity and product quality.
+  I am a Senior Software Engineer, passionate about learning new technologies and improving processes to enhance team productivity and product quality.
